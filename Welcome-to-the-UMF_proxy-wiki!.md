@@ -1,5 +1,3 @@
-Welcome to the UMF_proxy wiki!
-
 The code zlsd.py (or zlsd.ipynb if you prefer notebooks) calculates $\alpha\text{B}^2$, a proxy of the unsigned magnetic flux.
 
 The approach is described here:
