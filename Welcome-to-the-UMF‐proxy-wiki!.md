@@ -5,7 +5,7 @@ The approach is described here:
 
 The proxy was extracted from Sun-as-a-star observations from HARPS-N ([Collier Cameron et al. 2019](https://arxiv.org/abs/1904.12186), [Dumusque et al. 2021](https://arxiv.org/abs/2009.01945)).
 
-More information on unsigned magnetic flux from the Sun:
+More information on unsigned magnetic flux from the SDO/HMI observations:
 [Haywood et al 2022](https://arxiv.org/abs/2005.13386).
 
 The code provided in this repository uses the same data preprocessing and cleaning approach as [MM-LSD](https://github.com/florian-lienhard/MM-LSD).
